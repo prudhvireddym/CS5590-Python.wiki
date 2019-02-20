@@ -1,15 +1,9 @@
-
-pranitha karumanchi <pranitha.karumanchi99@gmail.com>
-7:27 PM (11 minutes ago)
-to me
-
 ICP 4
 
-NAME : PRANITHA SAROJ KARUMANCHI
+NAME : PRUDHVI REDDY MALKAPURAM
 
-CLASS ID: 10
+CLASS ID: 14
 
-### YOUTUBE VIDEO LINK:
 
 Implementing Naïve Bayes method using scikit-learn library.
 
